@@ -1,0 +1,39 @@
+{
+  "claim_id": "claim_07_ortho_tkr_multi_error",
+  "title": "Total Knee Replacement Multi-Error",
+  "is_clean": false,
+  "expected_findings": [
+    {
+      "rule": "upcoding_price_outlier",
+      "line_ids": [
+        "L3"
+      ],
+      "rupee_impact": 60000.0
+    },
+    {
+      "rule": "room_rent_proportionate_deduction",
+      "line_ids": [
+        "L1",
+        "L4",
+        "L5"
+      ],
+      "rupee_impact": 28700.0
+    },
+    {
+      "rule": "unbundling",
+      "line_ids": [
+        "L2"
+      ],
+      "rupee_impact": 5000.0
+    },
+    {
+      "rule": "non_payable_consumable",
+      "line_ids": [
+        "L6"
+      ],
+      "rupee_impact": 2200.0
+    }
+  ],
+  "expected_total_flagged": 95900.0,
+  "notes": "Multiple errors: upcoded knee implant, room rent breach + proportionate deduction, unbundled nursing, non-payable consumables."
+}

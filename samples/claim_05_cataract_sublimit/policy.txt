@@ -1,0 +1,16 @@
+HEALTH INSURANCE POLICY SCHEDULE - NEW INDIA ASSURANCE
+Policy Plan: Arogya Sanjeevani
+Sum Insured: INR 300,000.00
+Room Rent Cap: INR 5,000.00 per day (Proportionate deduction applies on excess)
+Mandatory Co-Pay: 5%
+Sub-Limits: surgery: INR 30,000
+Exclusions: Spectacles
+Non-Payable Items: gloves, mask, registration, admission kit, thermometer, sanitizer, file charges
+Policy Clauses:
+  - room_rent_cap: Clause 2.1 - Room Rent Cap & Proportionate Deduction
+  - sub_limits: Clause 2.3 - Category Sub-Limits
+  - copay: Clause 2.4 - Mandatory Co-Payment
+  - non_payable_items: Clause 3.2 - IRDAI Non-Payable Consumables & Admin
+  - duplicate_charge: Clause 4.1 - Duplicate & Unsubstantiated Billing
+  - unbundling: Clause 4.3 - Bundled Room & Package Charges
+  - upcoding: Clause 4.5 - Reasonable & Customary Charges

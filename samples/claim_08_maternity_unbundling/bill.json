@@ -1,0 +1,56 @@
+{
+  "patient": "Ananya Verma",
+  "hospital_name": "Cloudnine Hospital Bengaluru",
+  "admission_date": "2026-05-01",
+  "discharge_date": "2026-05-04",
+  "room_type": "Package Suite",
+  "total_days": 3,
+  "line_items": [
+    {
+      "id": "L1",
+      "description": "Maternity C-Section Package",
+      "category": "package",
+      "qty": 1.0,
+      "unit_price": 65000.0,
+      "amount": 65000.0,
+      "date": "2026-05-01"
+    },
+    {
+      "id": "L2",
+      "description": "Operation Theatre Charges",
+      "category": "surgery",
+      "qty": 1.0,
+      "unit_price": 12000.0,
+      "amount": 12000.0,
+      "date": "2026-05-01"
+    },
+    {
+      "id": "L3",
+      "description": "Anaesthesia Charges",
+      "category": "doctor_fee",
+      "qty": 1.0,
+      "unit_price": 8000.0,
+      "amount": 8000.0,
+      "date": "2026-05-01"
+    },
+    {
+      "id": "L4",
+      "description": "Patient Diet Charges",
+      "category": "other",
+      "qty": 3.0,
+      "unit_price": 800.0,
+      "amount": 2400.0,
+      "date": "2026-05-02"
+    },
+    {
+      "id": "L5",
+      "description": "Newborn Pharmacy",
+      "category": "pharmacy",
+      "qty": 1.0,
+      "unit_price": 4600.0,
+      "amount": 4600.0,
+      "date": "2026-05-02"
+    }
+  ],
+  "declared_total": 92000.0
+}

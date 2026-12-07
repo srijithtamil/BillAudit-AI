@@ -1,0 +1,8 @@
+{
+  "claim_id": "claim_06_clean_dengue_ward",
+  "title": "Clean Dengue Fever Ward Admission",
+  "is_clean": true,
+  "expected_findings": [],
+  "expected_total_flagged": 0,
+  "notes": "Clean dengue fever admission within room rent cap and reference tariffs."
+}

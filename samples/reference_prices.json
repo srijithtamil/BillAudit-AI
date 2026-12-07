@@ -1,0 +1,97 @@
+{
+  "currency": "INR",
+  "source": "Synthetic Indian NABH/CGHS-aligned Reference Tariff Table",
+  "items": [
+    {
+      "key": "mri_brain",
+      "aliases": ["mri brain", "mri scan brain", "brain mri"],
+      "max_reasonable": 8500,
+      "category": "diagnostics"
+    },
+    {
+      "key": "ct_scan_chest",
+      "aliases": ["ct scan chest", "hrct chest", "ct chest"],
+      "max_reasonable": 6500,
+      "category": "diagnostics"
+    },
+    {
+      "key": "cbc_blood_test",
+      "aliases": ["cbc", "complete blood count", "hemogram"],
+      "max_reasonable": 600,
+      "category": "diagnostics"
+    },
+    {
+      "key": "lipid_profile",
+      "aliases": ["lipid profile", "cholesterol panel"],
+      "max_reasonable": 1200,
+      "category": "diagnostics"
+    },
+    {
+      "key": "ecg",
+      "aliases": ["ecg", "electrocardiogram"],
+      "max_reasonable": 500,
+      "category": "diagnostics"
+    },
+    {
+      "key": "echo_2d",
+      "aliases": ["2d echo", "echocardiography", "echo cardiogram"],
+      "max_reasonable": 3000,
+      "category": "diagnostics"
+    },
+    {
+      "key": "xray_chest",
+      "aliases": ["x-ray chest", "chest xray", "chest x-ray"],
+      "max_reasonable": 800,
+      "category": "diagnostics"
+    },
+    {
+      "key": "ultrasound_abdomen",
+      "aliases": ["usg abdomen", "ultrasound abdomen", "sonography abdomen"],
+      "max_reasonable": 2000,
+      "category": "diagnostics"
+    },
+    {
+      "key": "surgeon_consultation",
+      "aliases": ["surgeon consultation", "specialist consultation", "consultant visit"],
+      "max_reasonable": 2000,
+      "category": "doctor_fee"
+    },
+    {
+      "key": "laparoscopic_appendectomy",
+      "aliases": ["laparoscopic appendectomy", "appendectomy surgery"],
+      "max_reasonable": 45000,
+      "category": "surgery"
+    },
+    {
+      "key": "cataract_phaco_iol",
+      "aliases": ["cataract surgery", "phacoemulsification", "phaco with iol"],
+      "max_reasonable": 35000,
+      "category": "surgery"
+    },
+    {
+      "key": "coronary_stent_des",
+      "aliases": ["drug eluting stent", "coronary stent", "des stent"],
+      "max_reasonable": 40000,
+      "category": "implants"
+    },
+    {
+      "key": "knee_implant_standard",
+      "aliases": ["knee prosthesis", "tkr implant", "knee implant"],
+      "max_reasonable": 85000,
+      "category": "implants"
+    },
+    {
+      "key": "icu_ventilator_per_day",
+      "aliases": ["ventilator charges", "mechanical ventilation"],
+      "max_reasonable": 6000,
+      "category": "other"
+    },
+    {
+      "key": "physiotherapy_session",
+      "aliases": ["physiotherapy", "physio session"],
+      "max_reasonable": 1000,
+      "category": "other"
+    }
+  ]
+}
+

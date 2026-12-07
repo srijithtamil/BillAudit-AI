@@ -1,0 +1,23 @@
+{
+  "claim_id": "claim_08_maternity_unbundling",
+  "title": "Maternity Package Unbundling + 20% Co-pay",
+  "is_clean": false,
+  "expected_findings": [
+    {
+      "rule": "unbundling",
+      "line_ids": [
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "rupee_impact": 22400.0
+    },
+    {
+      "rule": "copay",
+      "line_ids": [],
+      "rupee_impact": 13920.0
+    }
+  ],
+  "expected_total_flagged": 36320.0,
+  "notes": "OT charges, anaesthesia, and diet billed separately alongside all-inclusive maternity package + 20% co-pay."
+}

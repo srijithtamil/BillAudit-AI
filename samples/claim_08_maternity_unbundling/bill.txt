@@ -1,0 +1,14 @@
+HOSPITAL ITEMIZED BILL - CLOUDNINE HOSPITAL BENGALURU
+Patient Name: Ananya Verma
+Admission Date: 2026-05-01 | Discharge Date: 2026-05-04 (3 Days)
+Room Category: Package Suite
+------------------------------------------------------------------------------
+ID   Date        Description                        Cat          Qty     Rate    Amount
+------------------------------------------------------------------------------
+L1   2026-05-01  Maternity C-Section Package        package        1   65,000    65,000
+L2   2026-05-01  Operation Theatre Charges          surgery        1   12,000    12,000
+L3   2026-05-01  Anaesthesia Charges                doctor_fee     1    8,000     8,000
+L4   2026-05-02  Patient Diet Charges               other          3      800     2,400
+L5   2026-05-02  Newborn Pharmacy                   pharmacy       1    4,600     4,600
+------------------------------------------------------------------------------
+DECLARED TOTAL (INR):                                                92,000.00

@@ -1,0 +1,14 @@
+HOSPITAL ITEMIZED BILL - KIMS HOSPITAL HYDERABAD
+Patient Name: Sneha Reddy
+Admission Date: 2026-06-01 | Discharge Date: 2026-06-03 (2 Days)
+Room Category: Semi-Private
+------------------------------------------------------------------------------
+ID   Date        Description                        Cat          Qty     Rate    Amount
+------------------------------------------------------------------------------
+L1   2026-06-01  Semi-Private Room Rent             room_rent      2    4,500     9,000
+L2   2026-06-01  Laparoscopic Cholecystectomy       surgery        1   42,000    42,000
+L3   2026-06-01  X-Ray Chest                        diagnostics    1      700       700
+L4   2026-06-02  Surgeon Consultation               doctor_fee     2    1,500     3,000
+L5   2026-06-02  Discharge Medicines                pharmacy       1    2,800     2,800
+------------------------------------------------------------------------------
+DECLARED TOTAL (INR):                                                57,500.00

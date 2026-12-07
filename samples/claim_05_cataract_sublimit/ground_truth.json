@@ -1,0 +1,35 @@
+{
+  "claim_id": "claim_05_cataract_sublimit",
+  "title": "Cataract Sub-limit Breach + Unbundled RMO + Non-Payable Kit",
+  "is_clean": false,
+  "expected_findings": [
+    {
+      "rule": "sub_limit_breach",
+      "line_ids": [
+        "L2"
+      ],
+      "rupee_impact": 12000.0
+    },
+    {
+      "rule": "copay",
+      "line_ids": [],
+      "rupee_impact": 1650.0
+    },
+    {
+      "rule": "unbundling",
+      "line_ids": [
+        "L3"
+      ],
+      "rupee_impact": 1500.0
+    },
+    {
+      "rule": "non_payable_consumable",
+      "line_ids": [
+        "L4"
+      ],
+      "rupee_impact": 950.0
+    }
+  ],
+  "expected_total_flagged": 16100.0,
+  "notes": "Cataract surgery \u20b942,000 exceeds \u20b930,000 surgery sub-limit + unbundled RMO + non-payable kit + 5% co-pay."
+}

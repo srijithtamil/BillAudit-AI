@@ -1,0 +1,28 @@
+{
+  "claim_id": "claim_04_cardiac_stent_upcoding",
+  "title": "Coronary Stent Price Outlier + Duplicate ECG + 10% Co-pay",
+  "is_clean": false,
+  "expected_findings": [
+    {
+      "rule": "upcoding_price_outlier",
+      "line_ids": [
+        "L2"
+      ],
+      "rupee_impact": 55000.0
+    },
+    {
+      "rule": "copay",
+      "line_ids": [],
+      "rupee_impact": 7675.0
+    },
+    {
+      "rule": "duplicate_charge",
+      "line_ids": [
+        "L4"
+      ],
+      "rupee_impact": 450.0
+    }
+  ],
+  "expected_total_flagged": 63125.0,
+  "notes": "DES Stent billed at \u20b995,000 vs \u20b940,000 reference max + duplicate ECG + 10% co-pay."
+}

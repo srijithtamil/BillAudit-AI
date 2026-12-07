@@ -1,0 +1,65 @@
+{
+  "patient": "Priya Nair",
+  "hospital_name": "MANIPAL HOSPITAL BENGALURU",
+  "admission_date": "2026-02-01",
+  "discharge_date": "2026-02-05",
+  "room_type": "Deluxe Single",
+  "total_days": 4,
+  "line_items": [
+    {
+      "id": "L1",
+      "description": "Deluxe Single Room Rent",
+      "category": "room_rent",
+      "qty": 4.0,
+      "unit_price": 8000.0,
+      "amount": 32000.0,
+      "date": "2026-02-01"
+    },
+    {
+      "id": "L2",
+      "description": "Nursing Charges",
+      "category": "nursing",
+      "qty": 4.0,
+      "unit_price": 1200.0,
+      "amount": 4800.0,
+      "date": "2026-02-01"
+    },
+    {
+      "id": "L3",
+      "description": "Surgeon Fee - Cholecystectomy",
+      "category": "surgery",
+      "qty": 1.0,
+      "unit_price": 40000.0,
+      "amount": 40000.0,
+      "date": "2026-02-02"
+    },
+    {
+      "id": "L4",
+      "description": "Specialist Consultation",
+      "category": "doctor_fee",
+      "qty": 4.0,
+      "unit_price": 1500.0,
+      "amount": 6000.0,
+      "date": "2026-02-02"
+    },
+    {
+      "id": "L5",
+      "description": "USG Abdomen",
+      "category": "diagnostics",
+      "qty": 1.0,
+      "unit_price": 1800.0,
+      "amount": 1800.0,
+      "date": "2026-02-01"
+    },
+    {
+      "id": "L6",
+      "description": "Post-Op Pharmacy",
+      "category": "pharmacy",
+      "qty": 1.0,
+      "unit_price": 6400.0,
+      "amount": 6400.0,
+      "date": "2026-02-03"
+    }
+  ],
+  "declared_total": 91000.0
+}

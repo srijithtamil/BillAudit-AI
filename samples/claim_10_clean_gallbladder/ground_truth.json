@@ -1,0 +1,8 @@
+{
+  "claim_id": "claim_10_clean_gallbladder",
+  "title": "Clean Laparoscopic Cholecystectomy",
+  "is_clean": true,
+  "expected_findings": [],
+  "expected_total_flagged": 0,
+  "notes": "Clean gallbladder surgery claim within room cap and reference prices."
+}

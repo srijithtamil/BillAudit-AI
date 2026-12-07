@@ -1,0 +1,26 @@
+{
+  "claim_id": "claim_02_room_rent_prop_deduction",
+  "title": "Deluxe Room Breach + Proportionate Deduction + Unbundled Nursing",
+  "is_clean": false,
+  "expected_findings": [
+    {
+      "rule": "room_rent_proportionate_deduction",
+      "line_ids": [
+        "L1",
+        "L3",
+        "L4",
+        "L5"
+      ],
+      "rupee_impact": 29925.0
+    },
+    {
+      "rule": "unbundling",
+      "line_ids": [
+        "L2"
+      ],
+      "rupee_impact": 4800.0
+    }
+  ],
+  "expected_total_flagged": 34725.0,
+  "notes": "Room rent \u20b98,000/day vs \u20b95,000 cap triggers 37.5% proportionate deduction on associate charges + unbundled nursing."
+}

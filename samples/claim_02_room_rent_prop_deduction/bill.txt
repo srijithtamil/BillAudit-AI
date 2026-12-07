@@ -1,0 +1,15 @@
+HOSPITAL ITEMIZED BILL - MANIPAL HOSPITAL BENGALURU
+Patient Name: Priya Nair
+Admission Date: 2026-02-01 | Discharge Date: 2026-02-05 (4 Days)
+Room Category: Deluxe Single
+------------------------------------------------------------------------------
+ID   Date        Description                        Cat          Qty     Rate    Amount
+------------------------------------------------------------------------------
+L1   2026-02-01  Deluxe Single Room Rent            room_rent      4    8,000    32,000
+L2   2026-02-01  Nursing Charges                    nursing        4    1,200     4,800
+L3   2026-02-02  Surgeon Fee - Cholecystectomy      surgery        1   40,000    40,000
+L4   2026-02-02  Specialist Consultation            doctor_fee     4    1,500     6,000
+L5   2026-02-01  USG Abdomen                        diagnostics    1    1,800     1,800
+L6   2026-02-03  Post-Op Pharmacy                   pharmacy       1    6,400     6,400
+------------------------------------------------------------------------------
+DECLARED TOTAL (INR):                                                91,000.00

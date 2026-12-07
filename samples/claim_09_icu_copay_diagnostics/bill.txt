@@ -1,0 +1,15 @@
+HOSPITAL ITEMIZED BILL - MEDANTA GURUGRAM
+Patient Name: Rajesh Gupta
+Admission Date: 2026-05-15 | Discharge Date: 2026-05-18 (3 Days)
+Room Category: ICU
+------------------------------------------------------------------------------
+ID   Date        Description                        Cat          Qty     Rate    Amount
+------------------------------------------------------------------------------
+L1   2026-05-15  ICU Bed Charges                    room_rent      3    9,000    27,000
+L2   2026-05-15  CT Scan Chest                      diagnostics    1   14,000    14,000
+L3   2026-05-16  CBC Blood Test                     diagnostics    1      550       550
+L4   2026-05-16  CBC Blood Test                     diagnostics    1      550       550
+L5   2026-05-16  Pulmonologist Consultation         doctor_fee     3    1,800     5,400
+L6   2026-05-17  ICU Pharmacy                       pharmacy       1   11,500    11,500
+------------------------------------------------------------------------------
+DECLARED TOTAL (INR):                                                59,000.00

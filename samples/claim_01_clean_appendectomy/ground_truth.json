@@ -1,0 +1,8 @@
+{
+  "claim_id": "claim_01_clean_appendectomy",
+  "title": "Clean Laparoscopic Appendectomy",
+  "is_clean": true,
+  "expected_findings": [],
+  "expected_total_flagged": 0,
+  "notes": "Clean claim within room rent cap, no duplicates, no unbundling, no non-payables."
+}

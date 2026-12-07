@@ -1,0 +1,15 @@
+HOSPITAL ITEMIZED BILL - MAX SUPER SPECIALITY DELHI
+Patient Name: Kamala Devi
+Admission Date: 2026-04-10 | Discharge Date: 2026-04-15 (5 Days)
+Room Category: Single Private
+------------------------------------------------------------------------------
+ID   Date        Description                        Cat          Qty     Rate    Amount
+------------------------------------------------------------------------------
+L1   2026-04-10  Single Private Room Rent           room_rent      5    7,500    37,500
+L2   2026-04-10  Nursing Charges                    nursing        5    1,000     5,000
+L3   2026-04-11  Knee Prosthesis Implant            implants       1  145,000   145,000
+L4   2026-04-11  Orthopaedic Surgeon Fee            surgery        1   45,000    45,000
+L5   2026-04-12  Physiotherapy Session              other          4      900     3,600
+L6   2026-04-11  Sanitizer & Gloves                 consumables    1    2,200     2,200
+------------------------------------------------------------------------------
+DECLARED TOTAL (INR):                                               238,300.00

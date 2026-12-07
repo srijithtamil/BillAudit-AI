@@ -1,0 +1,28 @@
+{
+  "claim_id": "claim_09_icu_copay_diagnostics",
+  "title": "ICU Upcoded CT Chest + Duplicate CBC + 15% Co-pay",
+  "is_clean": false,
+  "expected_findings": [
+    {
+      "rule": "copay",
+      "line_ids": [],
+      "rupee_impact": 7642.5
+    },
+    {
+      "rule": "upcoding_price_outlier",
+      "line_ids": [
+        "L2"
+      ],
+      "rupee_impact": 7500.0
+    },
+    {
+      "rule": "duplicate_charge",
+      "line_ids": [
+        "L4"
+      ],
+      "rupee_impact": 550.0
+    }
+  ],
+  "expected_total_flagged": 15692.5,
+  "notes": "CT Scan Chest billed at \u20b914,000 vs \u20b96,500 reference max + duplicate CBC + 15% co-pay."
+}

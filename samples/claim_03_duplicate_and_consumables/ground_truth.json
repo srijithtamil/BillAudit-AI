@@ -1,0 +1,24 @@
+{
+  "claim_id": "claim_03_duplicate_and_consumables",
+  "title": "Duplicate MRI + Non-Payable Consumables & Admin",
+  "is_clean": false,
+  "expected_findings": [
+    {
+      "rule": "duplicate_charge",
+      "line_ids": [
+        "L3"
+      ],
+      "rupee_impact": 7500.0
+    },
+    {
+      "rule": "non_payable_consumable",
+      "line_ids": [
+        "L4",
+        "L5"
+      ],
+      "rupee_impact": 3000.0
+    }
+  ],
+  "expected_total_flagged": 10500.0,
+  "notes": "Duplicate MRI Brain on same date + non-payable gloves/mask and registration/file charges."
+}

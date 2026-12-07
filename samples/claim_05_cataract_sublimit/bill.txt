@@ -1,0 +1,13 @@
+HOSPITAL ITEMIZED BILL - SANKARA EYE HOSPITAL
+Patient Name: Meena Kulkarni
+Admission Date: 2026-03-10 | Discharge Date: 2026-03-10 (1 Days)
+Room Category: Daycare
+------------------------------------------------------------------------------
+ID   Date        Description                        Cat          Qty     Rate    Amount
+------------------------------------------------------------------------------
+L1   2026-03-10  Daycare Room Rent                  room_rent      1    3,000     3,000
+L2   2026-03-10  Cataract Surgery Phaco with IOL    surgery        1   42,000    42,000
+L3   2026-03-10  RMO Visit Charges                  doctor_fee     1    1,500     1,500
+L4   2026-03-10  Admission Kit & Thermometer        consumables    1      950       950
+------------------------------------------------------------------------------
+DECLARED TOTAL (INR):                                                47,450.00

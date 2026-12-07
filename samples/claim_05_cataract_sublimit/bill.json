@@ -1,0 +1,47 @@
+{
+  "patient": "Meena Kulkarni",
+  "hospital_name": "Sankara Eye Hospital",
+  "admission_date": "2026-03-10",
+  "discharge_date": "2026-03-10",
+  "room_type": "Daycare",
+  "total_days": 1,
+  "line_items": [
+    {
+      "id": "L1",
+      "description": "Daycare Room Rent",
+      "category": "room_rent",
+      "qty": 1.0,
+      "unit_price": 3000.0,
+      "amount": 3000.0,
+      "date": "2026-03-10"
+    },
+    {
+      "id": "L2",
+      "description": "Cataract Surgery Phaco with IOL",
+      "category": "surgery",
+      "qty": 1.0,
+      "unit_price": 42000.0,
+      "amount": 42000.0,
+      "date": "2026-03-10"
+    },
+    {
+      "id": "L3",
+      "description": "RMO Visit Charges",
+      "category": "doctor_fee",
+      "qty": 1.0,
+      "unit_price": 1500.0,
+      "amount": 1500.0,
+      "date": "2026-03-10"
+    },
+    {
+      "id": "L4",
+      "description": "Admission Kit & Thermometer",
+      "category": "consumables",
+      "qty": 1.0,
+      "unit_price": 950.0,
+      "amount": 950.0,
+      "date": "2026-03-10"
+    }
+  ],
+  "declared_total": 47450.0
+}

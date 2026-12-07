@@ -1,0 +1,65 @@
+{
+  "patient": "Kamala Devi",
+  "hospital_name": "Max Super Speciality Delhi",
+  "admission_date": "2026-04-10",
+  "discharge_date": "2026-04-15",
+  "room_type": "Single Private",
+  "total_days": 5,
+  "line_items": [
+    {
+      "id": "L1",
+      "description": "Single Private Room Rent",
+      "category": "room_rent",
+      "qty": 5.0,
+      "unit_price": 7500.0,
+      "amount": 37500.0,
+      "date": "2026-04-10"
+    },
+    {
+      "id": "L2",
+      "description": "Nursing Charges",
+      "category": "nursing",
+      "qty": 5.0,
+      "unit_price": 1000.0,
+      "amount": 5000.0,
+      "date": "2026-04-10"
+    },
+    {
+      "id": "L3",
+      "description": "Knee Prosthesis Implant",
+      "category": "implants",
+      "qty": 1.0,
+      "unit_price": 145000.0,
+      "amount": 145000.0,
+      "date": "2026-04-11"
+    },
+    {
+      "id": "L4",
+      "description": "Orthopaedic Surgeon Fee",
+      "category": "surgery",
+      "qty": 1.0,
+      "unit_price": 45000.0,
+      "amount": 45000.0,
+      "date": "2026-04-11"
+    },
+    {
+      "id": "L5",
+      "description": "Physiotherapy Session",
+      "category": "other",
+      "qty": 4.0,
+      "unit_price": 900.0,
+      "amount": 3600.0,
+      "date": "2026-04-12"
+    },
+    {
+      "id": "L6",
+      "description": "Sanitizer & Gloves",
+      "category": "consumables",
+      "qty": 1.0,
+      "unit_price": 2200.0,
+      "amount": 2200.0,
+      "date": "2026-04-11"
+    }
+  ],
+  "declared_total": 238300.0
+}

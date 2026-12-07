@@ -1,0 +1,14 @@
+HOSPITAL ITEMIZED BILL - APOLLO SPECTRA PUNE
+Patient Name: Aarav Sharma
+Admission Date: 2026-01-10 | Discharge Date: 2026-01-13 (3 Days)
+Room Category: Twin Sharing
+------------------------------------------------------------------------------
+ID   Date        Description                        Cat          Qty     Rate    Amount
+------------------------------------------------------------------------------
+L1   2026-01-10  Twin Sharing Room Rent             room_rent      3    4,000    12,000
+L2   2026-01-10  Laparoscopic Appendectomy          surgery        1   38,000    38,000
+L3   2026-01-11  Surgeon Consultation               doctor_fee     2    1,500     3,000
+L4   2026-01-10  CBC Blood Test                     diagnostics    1      500       500
+L5   2026-01-11  IV Antibiotics & Fluids            pharmacy       1    4,500     4,500
+------------------------------------------------------------------------------
+DECLARED TOTAL (INR):                                                58,000.00

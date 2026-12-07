@@ -1,0 +1,15 @@
+HOSPITAL ITEMIZED BILL - RUBY HALL CLINIC PUNE
+Patient Name: Rohan Deshmukh
+Admission Date: 2026-02-10 | Discharge Date: 2026-02-13 (3 Days)
+Room Category: Semi-Private
+------------------------------------------------------------------------------
+ID   Date        Description                        Cat          Qty     Rate    Amount
+------------------------------------------------------------------------------
+L1   2026-02-10  Semi-Private Room Rent             room_rent      3    4,500    13,500
+L2   2026-02-10  MRI Brain                          diagnostics    1    7,500     7,500
+L3   2026-02-10  MRI Brain                          diagnostics    1    7,500     7,500
+L4   2026-02-10  Surgical Gloves & Mask Kit         consumables    1    1,800     1,800
+L5   2026-02-10  Hospital Registration & File Char  admin          1    1,200     1,200
+L6   2026-02-11  Neurologist Consultation           doctor_fee     3    1,500     4,500
+------------------------------------------------------------------------------
+DECLARED TOTAL (INR):                                                36,000.00

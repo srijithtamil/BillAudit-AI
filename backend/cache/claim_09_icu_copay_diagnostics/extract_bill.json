@@ -1,0 +1,65 @@
+{
+  "patient": "Rajesh Gupta",
+  "hospital_name": "Medanta Gurugram",
+  "admission_date": "2026-05-15",
+  "discharge_date": "2026-05-18",
+  "room_type": "ICU",
+  "total_days": 3,
+  "line_items": [
+    {
+      "id": "L1",
+      "description": "ICU Bed Charges",
+      "category": "room_rent",
+      "qty": 3.0,
+      "unit_price": 9000.0,
+      "amount": 27000.0,
+      "date": "2026-05-15"
+    },
+    {
+      "id": "L2",
+      "description": "CT Scan Chest",
+      "category": "diagnostics",
+      "qty": 1.0,
+      "unit_price": 14000.0,
+      "amount": 14000.0,
+      "date": "2026-05-15"
+    },
+    {
+      "id": "L3",
+      "description": "CBC Blood Test",
+      "category": "diagnostics",
+      "qty": 1.0,
+      "unit_price": 550.0,
+      "amount": 550.0,
+      "date": "2026-05-16"
+    },
+    {
+      "id": "L4",
+      "description": "CBC Blood Test",
+      "category": "diagnostics",
+      "qty": 1.0,
+      "unit_price": 550.0,
+      "amount": 550.0,
+      "date": "2026-05-16"
+    },
+    {
+      "id": "L5",
+      "description": "Pulmonologist Consultation",
+      "category": "doctor_fee",
+      "qty": 3.0,
+      "unit_price": 1800.0,
+      "amount": 5400.0,
+      "date": "2026-05-16"
+    },
+    {
+      "id": "L6",
+      "description": "ICU Pharmacy",
+      "category": "pharmacy",
+      "qty": 1.0,
+      "unit_price": 11500.0,
+      "amount": 11500.0,
+      "date": "2026-05-17"
+    }
+  ],
+  "declared_total": 59000.0
+}

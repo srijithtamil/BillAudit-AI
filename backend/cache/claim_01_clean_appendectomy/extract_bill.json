@@ -1,0 +1,56 @@
+{
+  "patient": "Aarav Sharma",
+  "hospital_name": "Apollo Spectra Pune",
+  "admission_date": "2026-01-10",
+  "discharge_date": "2026-01-13",
+  "room_type": "Twin Sharing",
+  "total_days": 3,
+  "line_items": [
+    {
+      "id": "L1",
+      "description": "Twin Sharing Room Rent",
+      "category": "room_rent",
+      "qty": 3.0,
+      "unit_price": 4000.0,
+      "amount": 12000.0,
+      "date": "2026-01-10"
+    },
+    {
+      "id": "L2",
+      "description": "Laparoscopic Appendectomy",
+      "category": "surgery",
+      "qty": 1.0,
+      "unit_price": 38000.0,
+      "amount": 38000.0,
+      "date": "2026-01-10"
+    },
+    {
+      "id": "L3",
+      "description": "Surgeon Consultation",
+      "category": "doctor_fee",
+      "qty": 2.0,
+      "unit_price": 1500.0,
+      "amount": 3000.0,
+      "date": "2026-01-11"
+    },
+    {
+      "id": "L4",
+      "description": "CBC Blood Test",
+      "category": "diagnostics",
+      "qty": 1.0,
+      "unit_price": 500.0,
+      "amount": 500.0,
+      "date": "2026-01-10"
+    },
+    {
+      "id": "L5",
+      "description": "IV Antibiotics & Fluids",
+      "category": "pharmacy",
+      "qty": 1.0,
+      "unit_price": 4500.0,
+      "amount": 4500.0,
+      "date": "2026-01-11"
+    }
+  ],
+  "declared_total": 58000.0
+}
